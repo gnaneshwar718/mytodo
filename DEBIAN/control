@@ -1,0 +1,8 @@
+Package: mytodo
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Gnaneshwar <gnaneshwar718@gmail.com>
+Description: A simple TODO CLI tool with TUI support.
+ A cross-platform todo manager with add, list, delete and visual mode.
